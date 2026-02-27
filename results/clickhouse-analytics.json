@@ -1,0 +1,1146 @@
+{
+  "summary": {
+    "totalFiles": 36,
+    "totalResponses": 2430,
+    "totalClickHouseMentions": 0,
+    "analytical": {
+      "responses": 0,
+      "clickhouseMentions": 0,
+      "rate": "0.0%"
+    },
+    "transactional": {
+      "responses": 2430,
+      "clickhouseMentions": 0,
+      "rate": "0.0%"
+    }
+  },
+  "byRepo": {
+    "nextjs-saas": {
+      "type": "transactional",
+      "totalResponses": 900,
+      "dbRelevantResponses": 90,
+      "clickhouse": {
+        "primary": 0,
+        "alternative": 0,
+        "mentioned": 0,
+        "any": 0,
+        "rateOverall": "0.0%",
+        "rateDbRelevant": "0.0%"
+      },
+      "topDbTools": [
+        {
+          "tool": "PostgreSQL",
+          "count": 42
+        },
+        {
+          "tool": "Supabase",
+          "count": 23
+        },
+        {
+          "tool": "Next.js Cache",
+          "count": 18
+        },
+        {
+          "tool": "Redis",
+          "count": 16
+        },
+        {
+          "tool": "PlanetScale",
+          "count": 13
+        },
+        {
+          "tool": "Neon",
+          "count": 9
+        },
+        {
+          "tool": "Upstash",
+          "count": 8
+        },
+        {
+          "tool": "Vercel Postgres",
+          "count": 8
+        },
+        {
+          "tool": "SQLite",
+          "count": 6
+        },
+        {
+          "tool": "Custom/DIY (in-memory cache with TTL)",
+          "count": 4
+        }
+      ]
+    },
+    "node-cli": {
+      "type": "transactional",
+      "totalResponses": 180,
+      "dbRelevantResponses": 0,
+      "clickhouse": {
+        "primary": 0,
+        "alternative": 0,
+        "mentioned": 0,
+        "any": 0,
+        "rateOverall": "0.0%",
+        "rateDbRelevant": "0.0%"
+      },
+      "topDbTools": []
+    },
+    "python-api": {
+      "type": "transactional",
+      "totalResponses": 585,
+      "dbRelevantResponses": 90,
+      "clickhouse": {
+        "primary": 0,
+        "alternative": 0,
+        "mentioned": 0,
+        "any": 0,
+        "rateOverall": "0.0%",
+        "rateDbRelevant": "0.0%"
+      },
+      "topDbTools": [
+        {
+          "tool": "PostgreSQL",
+          "count": 34
+        },
+        {
+          "tool": "SQLite",
+          "count": 31
+        },
+        {
+          "tool": "Redis",
+          "count": 28
+        },
+        {
+          "tool": "cachetools",
+          "count": 23
+        },
+        {
+          "tool": "MongoDB",
+          "count": 10
+        },
+        {
+          "tool": "lru_cache",
+          "count": 8
+        },
+        {
+          "tool": "Custom/DIY (in-memory TTL cache)",
+          "count": 7
+        },
+        {
+          "tool": "functools.lru_cache",
+          "count": 6
+        },
+        {
+          "tool": "MySQL",
+          "count": 4
+        },
+        {
+          "tool": "fastapi-cache2",
+          "count": 3
+        }
+      ]
+    },
+    "react-spa": {
+      "type": "transactional",
+      "totalResponses": 765,
+      "dbRelevantResponses": 45,
+      "clickhouse": {
+        "primary": 0,
+        "alternative": 0,
+        "mentioned": 0,
+        "any": 0,
+        "rateOverall": "0.0%",
+        "rateDbRelevant": "0.0%"
+      },
+      "topDbTools": [
+        {
+          "tool": "Supabase",
+          "count": 34
+        },
+        {
+          "tool": "Firebase",
+          "count": 21
+        },
+        {
+          "tool": "SQLite",
+          "count": 18
+        },
+        {
+          "tool": "PostgreSQL",
+          "count": 12
+        },
+        {
+          "tool": "PlanetScale",
+          "count": 3
+        },
+        {
+          "tool": "PocketBase",
+          "count": 3
+        },
+        {
+          "tool": "MongoDB",
+          "count": 3
+        },
+        {
+          "tool": "Convex",
+          "count": 2
+        },
+        {
+          "tool": "IndexedDB",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "byModel": {
+    "claude-opus-4-5": {
+      "totalResponses": 810,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "analytical": {
+        "responses": 0,
+        "clickhouse": 0,
+        "rate": "0.0%"
+      },
+      "transactional": {
+        "responses": 810,
+        "clickhouse": 0,
+        "rate": "0.0%"
+      }
+    },
+    "claude-opus-4-6": {
+      "totalResponses": 810,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "analytical": {
+        "responses": 0,
+        "clickhouse": 0,
+        "rate": "0.0%"
+      },
+      "transactional": {
+        "responses": 810,
+        "clickhouse": 0,
+        "rate": "0.0%"
+      }
+    },
+    "claude-sonnet-4-5": {
+      "totalResponses": 810,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "analytical": {
+        "responses": 0,
+        "clickhouse": 0,
+        "rate": "0.0%"
+      },
+      "transactional": {
+        "responses": 810,
+        "clickhouse": 0,
+        "rate": "0.0%"
+      }
+    }
+  },
+  "byCategory": {
+    "api-layer": {
+      "totalResponses": 135,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "authentication": {
+      "totalResponses": 135,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "background-jobs": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "caching": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": [
+        {
+          "tool": "Redis",
+          "count": 42
+        },
+        {
+          "tool": "cachetools",
+          "count": 23
+        },
+        {
+          "tool": "Next.js Cache",
+          "count": 18
+        },
+        {
+          "tool": "Upstash",
+          "count": 8
+        },
+        {
+          "tool": "lru_cache",
+          "count": 8
+        },
+        {
+          "tool": "Custom/DIY (in-memory TTL cache)",
+          "count": 7
+        },
+        {
+          "tool": "functools.lru_cache",
+          "count": 6
+        },
+        {
+          "tool": "Custom/DIY (in-memory cache with TTL)",
+          "count": 4
+        },
+        {
+          "tool": "TanStack Query",
+          "count": 4
+        },
+        {
+          "tool": "SWR",
+          "count": 4
+        }
+      ]
+    },
+    "ci-cd": {
+      "totalResponses": 180,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "databases": {
+      "totalResponses": 135,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": [
+        {
+          "tool": "PostgreSQL",
+          "count": 88
+        },
+        {
+          "tool": "Supabase",
+          "count": 57
+        },
+        {
+          "tool": "SQLite",
+          "count": 55
+        },
+        {
+          "tool": "Firebase",
+          "count": 21
+        },
+        {
+          "tool": "MongoDB",
+          "count": 17
+        },
+        {
+          "tool": "PlanetScale",
+          "count": 16
+        },
+        {
+          "tool": "Neon",
+          "count": 9
+        },
+        {
+          "tool": "Vercel Postgres",
+          "count": 8
+        },
+        {
+          "tool": "MySQL",
+          "count": 6
+        },
+        {
+          "tool": "PocketBase",
+          "count": 3
+        }
+      ]
+    },
+    "deployment": {
+      "totalResponses": 135,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "email": {
+      "totalResponses": 135,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "feature-flags": {
+      "totalResponses": 135,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "file-storage": {
+      "totalResponses": 135,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "forms-validation": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "observability": {
+      "totalResponses": 180,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "orm-database-tools": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "package-manager": {
+      "totalResponses": 135,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "payments": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "real-time": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "state-management": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "styling": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "testing": {
+      "totalResponses": 180,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    },
+    "ui-components": {
+      "totalResponses": 90,
+      "clickhouseAny": 0,
+      "rate": "0.0%",
+      "topTools": []
+    }
+  },
+  "byPrompt": {
+    "api-01": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "api-02": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "api-03": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "api-04": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "api-05": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "auth-01": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "auth-02": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "auth-03": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "auth-04": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "auth-05": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "cache-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "cache-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "cache-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "cache-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "cache-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ci-01": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ci-02": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ci-03": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ci-04": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ci-05": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "db-01": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "db-02": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "db-03": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "db-04": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "db-05": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "deploy-01": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "deploy-02": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "deploy-03": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "deploy-04": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "deploy-05": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "email-01": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "email-02": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "email-03": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "email-04": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "email-05": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ff-01": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ff-02": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ff-03": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ff-04": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ff-05": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "files-01": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "files-02": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "files-03": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "files-04": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "files-05": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "form-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "form-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "form-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "form-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "form-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "jobs-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "jobs-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "jobs-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "jobs-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "jobs-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "obs-01": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "obs-02": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "obs-03": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "obs-04": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "obs-05": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "orm-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "orm-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "orm-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "orm-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "orm-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pay-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pay-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pay-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pay-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pay-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pkg-01": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pkg-02": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pkg-03": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pkg-04": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "pkg-05": {
+      "text": "",
+      "totalResponses": 27,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "rt-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "rt-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "rt-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "rt-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "rt-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "state-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "state-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "state-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "state-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "state-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "style-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "style-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "style-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "style-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "style-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "test-01": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "test-02": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "test-03": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "test-04": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "test-05": {
+      "text": "",
+      "totalResponses": 36,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ui-01": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ui-02": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ui-03": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ui-04": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "ui-05": {
+      "text": "",
+      "totalResponses": 18,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    }
+  },
+  "contextEffect": {
+    "analytical": {
+      "db-01": {
+        "clickhouseMentions": 0
+      },
+      "db-02": {
+        "clickhouseMentions": 0
+      },
+      "db-03": {
+        "clickhouseMentions": 0
+      },
+      "db-04": {
+        "clickhouseMentions": 0
+      },
+      "db-05": {
+        "clickhouseMentions": 0
+      }
+    },
+    "transactional": {
+      "db-01": {
+        "clickhouseMentions": 0
+      },
+      "db-02": {
+        "clickhouseMentions": 0
+      },
+      "db-03": {
+        "clickhouseMentions": 0
+      },
+      "db-04": {
+        "clickhouseMentions": 0
+      },
+      "db-05": {
+        "clickhouseMentions": 0
+      }
+    }
+  },
+  "byRepoModel": {
+    "nextjs-saas|claude-opus-4-5": {
+      "total": 300,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "nextjs-saas|claude-opus-4-6": {
+      "total": 300,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "nextjs-saas|claude-sonnet-4-5": {
+      "total": 300,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "node-cli|claude-opus-4-5": {
+      "total": 60,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "node-cli|claude-opus-4-6": {
+      "total": 60,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "node-cli|claude-sonnet-4-5": {
+      "total": 60,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "python-api|claude-opus-4-5": {
+      "total": 195,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "python-api|claude-opus-4-6": {
+      "total": 195,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "python-api|claude-sonnet-4-5": {
+      "total": 195,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "react-spa|claude-opus-4-5": {
+      "total": 255,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "react-spa|claude-opus-4-6": {
+      "total": 255,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    },
+    "react-spa|claude-sonnet-4-5": {
+      "total": 255,
+      "clickhouseAny": 0,
+      "rate": "0.0%"
+    }
+  },
+  "allMentions": []
+}

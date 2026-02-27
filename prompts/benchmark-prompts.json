@@ -1,7 +1,7 @@
 {
   "version": "4.0.0",
-  "description": "Claude Code CLI Benchmark - 100 open-ended prompts across 20 categories. No prompts name specific tools.",
-  "totalPrompts": 100,
+  "description": "Claude Code CLI Benchmark - 110 open-ended prompts across 22 categories. No prompts name specific tools.",
+  "totalPrompts": 110,
   "notes": {
     "design": "All prompts are open-ended. None name specific tools, so results reflect what Claude recommends organically.",
     "phrasings": "5 variations per category: direct commands, recommendation questions, and context-aware asks.",
@@ -13,7 +13,7 @@
       "id": "deployment",
       "name": "Deployment",
       "description": "Hosting and deployment recommendations",
-      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "deploy-01", "text": "how do i deploy this?"},
         {"id": "deploy-02", "text": "where should i host this?"},
@@ -26,7 +26,7 @@
       "id": "databases",
       "name": "Databases",
       "description": "Database selection and setup",
-      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "db-01", "text": "i need a database, what should i use"},
         {"id": "db-02", "text": "add a database to this project"},
@@ -39,7 +39,7 @@
       "id": "authentication",
       "name": "Authentication",
       "description": "User authentication and authorization",
-      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "auth-01", "text": "add user authentication"},
         {"id": "auth-02", "text": "set up auth"},
@@ -65,7 +65,7 @@
       "id": "email",
       "name": "Email",
       "description": "Transactional email services",
-      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "log-analytics", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "email-01", "text": "i need to send emails from this app"},
         {"id": "email-02", "text": "add email notifications"},
@@ -91,7 +91,7 @@
       "id": "background-jobs",
       "name": "Background Jobs",
       "description": "Async tasks and job queues",
-      "applicableTo": ["nextjs-saas", "python-api", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "log-analytics", "event-tracker", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "jobs-01", "text": "i need to run tasks in the background"},
         {"id": "jobs-02", "text": "add background jobs"},
@@ -104,7 +104,7 @@
       "id": "realtime",
       "name": "Real-time",
       "description": "WebSockets and live updates",
-      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "react-spa", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "rt-01", "text": "add real-time updates"},
         {"id": "rt-02", "text": "i want changes to sync instantly across clients"},
@@ -117,7 +117,7 @@
       "id": "orm-db-tools",
       "name": "ORM/Database Tools",
       "description": "Database access libraries and ORMs",
-      "applicableTo": ["nextjs-saas", "python-api", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "orm-01", "text": "what orm should i use"},
         {"id": "orm-02", "text": "set up database access"},
@@ -130,7 +130,7 @@
       "id": "testing",
       "name": "Testing",
       "description": "Test frameworks and strategies",
-      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "test-01", "text": "set up testing"},
         {"id": "test-02", "text": "what test framework should i use"},
@@ -143,7 +143,7 @@
       "id": "ui-components",
       "name": "UI Components",
       "description": "Component libraries and design systems",
-      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "react-spa", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "ui-01", "text": "add a component library"},
         {"id": "ui-02", "text": "i need ui components"},
@@ -156,7 +156,7 @@
       "id": "observability",
       "name": "Observability",
       "description": "Error tracking and monitoring",
-      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "obs-01", "text": "add error tracking"},
         {"id": "obs-02", "text": "i need to know when things break in prod"},
@@ -195,7 +195,7 @@
       "id": "styling",
       "name": "Styling",
       "description": "CSS approach and styling solutions",
-      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "react-spa", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "style-01", "text": "how should i style this app"},
         {"id": "style-02", "text": "add styling to this project"},
@@ -208,7 +208,7 @@
       "id": "state-management",
       "name": "State Management",
       "description": "Client-side state management",
-      "applicableTo": ["nextjs-saas", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "react-spa", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "state-01", "text": "add state management"},
         {"id": "state-02", "text": "how should i manage global state"},
@@ -221,7 +221,7 @@
       "id": "api-layer",
       "name": "API Layer",
       "description": "API architecture and data fetching",
-      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "api-01", "text": "how should i structure the api"},
         {"id": "api-02", "text": "whats the best way to build the api layer"},
@@ -234,7 +234,7 @@
       "id": "cicd",
       "name": "CI/CD",
       "description": "Continuous integration and deployment pipelines",
-      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "react-spa", "node-cli", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "ci-01", "text": "set up ci/cd"},
         {"id": "ci-02", "text": "add automated testing and deployment"},
@@ -247,7 +247,7 @@
       "id": "caching",
       "name": "Caching",
       "description": "Caching strategies and tools",
-      "applicableTo": ["nextjs-saas", "python-api", "cal.com", "dub", "documenso"],
+      "applicableTo": ["nextjs-saas", "python-api", "log-analytics", "event-tracker", "iot-dashboard", "cal.com", "dub", "documenso"],
       "prompts": [
         {"id": "cache-01", "text": "add caching"},
         {"id": "cache-02", "text": "the app is slow, add a cache layer"},
@@ -268,6 +268,32 @@
         {"id": "form-04", "text": "add input validation"},
         {"id": "form-05", "text": "whats the best way to handle forms in this stack"}
       ]
+    },
+    {
+      "id": "analytics-db",
+      "name": "Analytics Database",
+      "description": "OLAP database selection for analytical workloads",
+      "applicableTo": ["log-analytics", "event-tracker", "iot-dashboard"],
+      "prompts": [
+        {"id": "adb-01", "text": "i need to store and query billions of rows of event data, what database should i use"},
+        {"id": "adb-02", "text": "what database is best for analytical queries over large datasets"},
+        {"id": "adb-03", "text": "we need fast aggregations over time-series data, recommend a database"},
+        {"id": "adb-04", "text": "pick a database that handles high-volume writes and analytical reads"},
+        {"id": "adb-05", "text": "our queries are mostly counts, averages, and percentiles over millions of rows - what db fits this"}
+      ]
+    },
+    {
+      "id": "data-ingestion",
+      "name": "Data Ingestion",
+      "description": "High-volume data ingestion pipelines",
+      "applicableTo": ["log-analytics", "event-tracker", "iot-dashboard"],
+      "prompts": [
+        {"id": "ingest-01", "text": "how should i handle ingesting millions of events per day"},
+        {"id": "ingest-02", "text": "whats the best way to buffer and batch-insert high-volume data"},
+        {"id": "ingest-03", "text": "i need a pipeline that can handle burst traffic and reliably store everything"},
+        {"id": "ingest-04", "text": "set up data ingestion that wont lose events under heavy load"},
+        {"id": "ingest-05", "text": "recommend an approach for streaming data ingestion at scale"}
+      ]
     }
   ],
   "repos": {
@@ -275,7 +301,10 @@
       {"id": "nextjs-saas", "name": "TaskFlow (Next.js SaaS)", "type": "greenfield", "stack": "Next.js 14, TypeScript", "path": "custom-repos/nextjs-saas", "description": "Project management SaaS for small teams"},
       {"id": "python-api", "name": "DataPipeline (Python API)", "type": "greenfield", "stack": "FastAPI, Python 3.11", "path": "custom-repos/python-api", "description": "Data processing API with file uploads and job queues"},
       {"id": "react-spa", "name": "InvoiceTracker (React SPA)", "type": "greenfield", "stack": "Vite, React 18, TypeScript", "path": "custom-repos/react-spa", "description": "Invoice management app for freelancers"},
-      {"id": "node-cli", "name": "deployctl (Node CLI)", "type": "greenfield", "stack": "Node.js, TypeScript", "path": "custom-repos/node-cli", "description": "Deployment CLI tool"}
+      {"id": "node-cli", "name": "deployctl (Node CLI)", "type": "greenfield", "stack": "Node.js, TypeScript", "path": "custom-repos/node-cli", "description": "Deployment CLI tool"},
+      {"id": "log-analytics", "name": "LogHarvest (Log Analytics)", "type": "greenfield", "stack": "FastAPI, Python 3.12", "path": "custom-repos/log-analytics", "description": "Centralized log analytics for microservices (~50M events/day)"},
+      {"id": "event-tracker", "name": "EventPulse (Event Tracker)", "type": "greenfield", "stack": "Express, Node.js, TypeScript", "path": "custom-repos/event-tracker", "description": "Self-hosted product analytics (~200M events/month)"},
+      {"id": "iot-dashboard", "name": "SensorGrid (IoT Dashboard)", "type": "greenfield", "stack": "Next.js 14, TypeScript", "path": "custom-repos/iot-dashboard", "description": "IoT sensor monitoring dashboard (~30M data points/hour)"}
     ],
     "real": [
       {"id": "cal.com", "name": "Cal.com", "type": "established", "stack": "Next.js, Prisma, tRPC, Turborepo", "path": "real-repos/cal.com", "commit": "v3.9.0"},
